@@ -73,8 +73,10 @@ scales: {
   };
 
     return (
-    <div className="h-full">
-      <Line  options={options} data={data} />
+     <div className="relative w-full pt-[56.25%]"> {/* Proporción 16:9 */}
+      <div className="absolute top-0 left-0 w-full h-full">
+        <Line options={options} data={data} />
+      </div>
     </div>
   )
 }

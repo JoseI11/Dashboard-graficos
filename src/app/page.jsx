@@ -1,10 +1,10 @@
 "use client";
 
 import React, { useState } from 'react';
-import data from '../../../public/data.json';
-import SalesChart from './components/SalesChart';
-import CategoryChart from './components/CategoryChart';
-import ClientsChart from './components/ClientsChart';
+import data from '../../public/data.json';
+import SalesChart from './dashboard/components/SalesChart';
+import CategoryChart from './dashboard/components/CategoryChart';
+import ClientsChart from './dashboard/components/ClientsChart';
 
 const DashboardPage = () => {
   const [selectedYear, setSelectedYear] = useState('2025');
@@ -23,12 +23,10 @@ const DashboardPage = () => {
     setClientsFilter(filter);
   };
 
-  // --- LÓGICA DE FILTRADO Y ORDENACIÓN ---
-  
-  // 1. Datos para el gráfico de líneas (CORREGIDO: ventas_anuales)
+
   const ventasAnualesData = data.ventas_anuales[selectedYear];
 
-  // 2. Lógica para el gráfico de barras (Ventas por Categoría) (CORREGIDO: ventas_por_categoria)
+ 
   const sortedCategories = [...data.ventas_por_categoria].sort((a, b) => {
     if (categorySortOrder === 'cantidad_vendida') {
       return b.cantidad_vendida - a.cantidad_vendida;
@@ -37,7 +35,7 @@ const DashboardPage = () => {
     }
   });
 
-  // 3. Lógica para el gráfico de torta (Clientes por País) (CORREGIDO: clientes_por_pais)
+
   const sortedClients = [...data.clientes_por_pais].sort((a, b) => b.cantidad - a.cantidad);
   let filteredClients = sortedClients;
 
@@ -56,7 +54,7 @@ const DashboardPage = () => {
     <div className="container mx-auto p-6">
       <h1 className="text-4xl font-bold mb-8 text-center">Dashboard de Ventas</h1>
       
-      {/* Filtro para el Gráfico de Líneas */}
+
       <div className="mb-6 flex justify-center items-center gap-4">
         <span className="font-semibold text-lg">Filtrar por año:</span>
         <button

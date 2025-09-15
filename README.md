@@ -19,7 +19,7 @@ src/
         SalesChart.jsx
         CategoryChart.jsx
         ClientsChart.jsx
-      page.jsx
+    page.jsx
 public/
   data.json
 ```
@@ -42,7 +42,7 @@ public/
    npm run dev
    ```
 
-4. Abre [http://localhost:3000/dashboard](http://localhost:3000/dashboard) en tu navegador.
+4. Abre [http://localhost:3000/](http://localhost:3000/) en tu navegador.
 
 ## Estructura de los Datos
 
@@ -68,7 +68,7 @@ El archivo [`public/data.json`](public/data.json) contiene la información de ve
 - [`SalesChart`](src/app/dashboard/components/SalesChart.jsx): Gráfico de líneas para ventas y nuevos clientes.
 - [`CategoryChart`](src/app/dashboard/components/CategoryChart.jsx): Gráfico de barras para ventas por categoría.
 - [`ClientsChart`](src/app/dashboard/components/ClientsChart.jsx): Gráfico de pastel para clientes por país.
-- [`DashboardPage`](src/app/dashboard/page.jsx): Página principal del dashboard, maneja los filtros y pasa los datos a los componentes de gráficos.
+- [`DashboardPage`](src/app/page.jsx): Página principal del dashboard, maneja los filtros y pasa los datos a los componentes de gráficos.
 
 
 ## Personalización
