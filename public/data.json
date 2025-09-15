@@ -1,0 +1,104 @@
+{
+  "ventas_anuales": {
+    "2024": [
+      {
+        "mes": "Enero",
+        "total_ventas": 48000,
+        "nuevos_clientes": 105
+      },
+      {
+        "mes": "Febrero",
+        "total_ventas": 55000,
+        "nuevos_clientes": 130
+      },
+      {
+        "mes": "Marzo",
+        "total_ventas": 65000,
+        "nuevos_clientes": 190
+      },
+      {
+        "mes": "Abril",
+        "total_ventas": 70000,
+        "nuevos_clientes": 165
+      },
+      {
+        "mes": "Mayo",
+        "total_ventas": 85000,
+        "nuevos_clientes": 220
+      },
+      {
+        "mes": "Junio",
+        "total_ventas": 95000,
+        "nuevos_clientes": 280
+      }
+    ],
+    "2025": [
+      {
+        "mes": "Enero",
+        "total_ventas": 55000,
+        "nuevos_clientes": 120
+      },
+      {
+        "mes": "Febrero",
+        "total_ventas": 62000,
+        "nuevos_clientes": 150
+      },
+      {
+        "mes": "Marzo",
+        "total_ventas": 78000,
+        "nuevos_clientes": 210
+      },
+      {
+        "mes": "Abril",
+        "total_ventas": 85000,
+        "nuevos_clientes": 180
+      },
+      {
+        "mes": "Mayo",
+        "total_ventas": 92000,
+        "nuevos_clientes": 240
+      },
+      {
+        "mes": "Junio",
+        "total_ventas": 105000,
+        "nuevos_clientes": 300
+      }
+    ]
+  },
+  "ventas_por_categoria": [
+    {
+      "categoria": "Electrónica",
+      "cantidad_vendida": 4500
+    },
+    {
+      "categoria": "Hogar y Jardín",
+      "cantidad_vendida": 2800
+    },
+    {
+      "categoria": "Moda",
+      "cantidad_vendida": 3200
+    },
+    {
+      "categoria": "Deportes",
+      "cantidad_vendida": 1500
+    }
+  ],
+  "clientes_por_pais": [
+    {
+      "pais": "Argentina",
+      "cantidad": 1800
+    },
+    {
+      "pais": "Chile",
+      "cantidad": 950
+    },
+    {
+      "pais": "México",
+      "cantidad": 1200
+    },
+    {
+      "pais": "Colombia",
+      "cantidad": 750
+    }
+  ]
+}

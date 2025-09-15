@@ -1,36 +1,80 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Dashboard de Gráficos
 
-## Getting Started
+Este proyecto es un dashboard interactivo construido con Next.js y React, que muestra información de ventas y clientes a través de gráficos utilizando [react-chartjs-2](https://github.com/reactchartjs/react-chartjs-2) y [Chart.js](https://www.chartjs.org/).
 
-First, run the development server:
+## Características
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- **Ventas mensuales y nuevos clientes:** Gráfico de líneas con doble eje Y.
+- **Ventas por categoría:** Gráfico de barras.
+- **Clientes por país:** Gráfico de pastel.
+- Filtros interactivos para año, orden de categorías y agrupación de países.
+
+## Estructura de Carpetas
+
+```
+src/
+  app/
+    dashboard/
+      components/
+        SalesChart.jsx
+        CategoryChart.jsx
+        ClientsChart.jsx
+      page.jsx
+public/
+  data.json
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Instalación
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+1. Clona el repositorio:
+   ```sh
+   git clone <url-del-repo>
+   cd Dashboard-graficos
+   ```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+2. Instala las dependencias:
+   ```sh
+   npm install
+   ```
 
-## Learn More
+3. Inicia el servidor de desarrollo:
+   ```sh
+   npm run dev
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+4. Abre [http://localhost:3000/dashboard](http://localhost:3000/dashboard) en tu navegador.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Estructura de los Datos
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+El archivo [`public/data.json`](public/data.json) contiene la información de ventas y clientes, con la siguiente estructura:
 
-## Deploy on Vercel
+```json
+{
+  "ventas_anuales": {
+    "2024": [ { "mes": "Enero", "total_ventas": 48000, "nuevos_clientes": 105 }, ... ],
+    "2025": [ ... ]
+  },
+  "ventas_por_categoria": [
+    { "categoria": "Electrónica", "cantidad_vendida": 4500 }, 
+  ],
+  "clientes_por_pais": [
+    { "pais": "Argentina", "cantidad": 1800 }, 
+  ]
+}
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Componentes Principales
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [`SalesChart`](src/app/dashboard/components/SalesChart.jsx): Gráfico de líneas para ventas y nuevos clientes.
+- [`CategoryChart`](src/app/dashboard/components/CategoryChart.jsx): Gráfico de barras para ventas por categoría.
+- [`ClientsChart`](src/app/dashboard/components/ClientsChart.jsx): Gráfico de pastel para clientes por país.
+- [`DashboardPage`](src/app/dashboard/page.jsx): Página principal del dashboard, maneja los filtros y pasa los datos a los componentes de gráficos.
+
+
+## Personalización
+
+Puedes modificar el archivo [`public/data.json`](public/data.json) para actualizar los datos que se muestran en los gráficos.
+
+## Autor
+
+José Imhoff
